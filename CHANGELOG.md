@@ -1,3 +1,10 @@
+## [1.1.5](https://github.com/idetik/coretik-page-builder/compare/v1.1.4...v1.1.5) (2026-12-03)
+
+
+### Bug Fixes
+
+* use current flexible row for admin block preview (ACF Extended 0.9 compat) ([3faaa3e](https://github.com/idetik/coretik-page-builder/commit/3faaa3e9d98e04bd721fb3a575ce4e99bea4601b))
+
 ## [1.1.4](https://github.com/idetik/coretik-page-builder/compare/v1.1.3...v1.1.4) (2023-10-25)
 
 
