@@ -77,8 +77,8 @@ abstract class Block implements BlockInterface
             if (!in_array($this->getName(), static::$fieldsHooked)) {
                 $block = $this;
                 \add_action('acfe/flexible/render/before_template/layout=' . $this->fields()->getName(), function () use ($block) {
-                    $data = get_fields();
-                    $data = current(current($data));
+                    // Current flexible row (ACFE 0.9+: get_fields() returns every block of the post)
+                    $data = \get_row(true) ?: current(current(\get_fields() ?: [])) ?: [];
                     $block->setProps($data)->render();
                 });
                 static::$fieldsHooked[] = $this->getName();
