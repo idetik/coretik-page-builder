@@ -1,3 +1,10 @@
+## [1.1.6](https://github.com/idetik/coretik-page-builder/compare/v1.1.5...v1.1.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* explicit nullable type for setBlocks() (PHP 8.4 deprecation) ([#6](https://github.com/idetik/coretik-page-builder/issues/6)) ([b8b9d29](https://github.com/idetik/coretik-page-builder/commit/b8b9d2964139d6c5defb9ebf44e067ecd68946d5))
+
 ## [1.1.5](https://github.com/idetik/coretik-page-builder/compare/v1.1.4...v1.1.5) (2026-12-03)
 
 
