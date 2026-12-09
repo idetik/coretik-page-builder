@@ -24,7 +24,7 @@ class Builder
         return $this;
     }
 
-    public function setBlocks(array $blocks, callable $wrapAction = null)
+    public function setBlocks(array $blocks, ?callable $wrapAction = null)
     {
         foreach ($blocks as $block) {
             $block = $this->factory->create($block, $this->context);
